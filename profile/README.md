@@ -2,17 +2,17 @@
 
 # HyterServices
 
-**Desarrollo de software · Stellar-Monitor**
+**Desarrollo de software · Minecraft Plugins**
 
 </div>
 
 ## Sobre la organización
 
-HyterServices es una organización de desarrollo de software. Su proyecto es **Stellar-Monitor**, una suite de plugins para redes de Minecraft (proxy BungeeCord y servidores Spigot) escrita en Java.
+HyterServices es una organización de desarrollo de software. Nuestro proyecto actual es **Stellar-Monitor**, una suite de plugins para redes de Minecraft (proxy BungeeCord y servidores Spigot) escrita en Java.
 
 ## Stellar-Monitor
 
-Repositorio privado: [`HyterServices/Stellar-Monitor`](https://github.com/HyterServices/Stellar-Monitor)
+Repositorio: [`HyterServices/Stellar-Monitor`](https://github.com/HyterServices/Stellar-Monitor)
 
 - **API común (`stellar-api`):** modelos de proxy y servidor, bus de paquetes Pidgin sobre Redis Pub/Sub y Server Monitor.
 - **Proxy (`stellar-proxy`):** plugin para BungeeCord con enrutamiento a hubs, modo de mantenimiento global y monitorización.
